@@ -1,0 +1,43 @@
+{
+  "collections": {
+    "pages": [
+      {
+        "id": "series",
+        "values": {
+          "title": "The series",
+          "slug": "series",
+          "body": [
+            {
+              "id": "m0",
+              "type": "richtext",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "The pictures are made in the week between the builders leaving and the boxes arriving."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "A series is a house, not a single room. Four pictures is the usual number."
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

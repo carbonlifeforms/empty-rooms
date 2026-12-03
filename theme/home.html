@@ -1,0 +1,18 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $works := .Site.Plugins.works.works }}
+<section class="series">
+  <div class="titles">
+    <p>{{ $home.line }}</p>
+    <h1>{{ $home.name }}</h1>
+    <ol>
+      {{ range $works }}
+      <li><a href="{{ .url }}"><span>{{ .position }}</span>{{ .title }}</a></li>
+      {{ end }}
+    </ol>
+  </div>
+  {{ with index $works 0 }}
+  <a class="hero" href="{{ .url }}">
+    {{ with .image }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+  </a>
+  {{ end }}
+</section>

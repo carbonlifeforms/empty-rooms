@@ -1,0 +1,11 @@
+{
+  "singletons": {
+    "home": {
+      "id": "singleton",
+      "values": {
+        "name": "Empty Rooms",
+        "line": "Before anyone moves in"
+      }
+    }
+  }
+}

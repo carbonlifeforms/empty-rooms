@@ -1,0 +1,74 @@
+{
+  "collections": {
+    "works": [
+      {
+        "id": "north",
+        "values": {
+          "title": "North light",
+          "slug": "north",
+          "year": "2026",
+          "band": "Before",
+          "position": "01",
+          "summary": "The front room, before the furniture.",
+          "image": {
+            "path": "media/74/7421074225b0c7e417b9c177bc9d138bec56cc84a62baa020924cedd86fc3098.jpg",
+            "alt": "An empty room with a north window."
+          },
+          "body": "The front room, before the furniture.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "kitchen",
+        "values": {
+          "title": "The kitchen",
+          "slug": "kitchen",
+          "year": "2026",
+          "band": "Before",
+          "position": "02",
+          "summary": "Cabinets in, and nothing on them.",
+          "image": {
+            "path": "media/21/21ded8fa48b193cd03403daa4770b9c889bed2b91211ed84f816c699bc9e717e.jpg",
+            "alt": "An empty kitchen."
+          },
+          "body": "Cabinets in, and nothing on them.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "bedroom",
+        "values": {
+          "title": "The bedroom",
+          "slug": "bedroom",
+          "year": "2026",
+          "band": "Before",
+          "position": "03",
+          "summary": "Boards, a curtain, the bed not yet here.",
+          "image": {
+            "path": "media/d5/d5ffbbb58b5827fd687a1c8b394634f44274ba396bb424a75c66c8b2eab1f1cd.jpg",
+            "alt": "An empty bedroom."
+          },
+          "body": "Boards, a curtain, the bed not yet here.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "stair",
+        "values": {
+          "title": "The stair",
+          "slug": "stair",
+          "year": "2026",
+          "band": "Before",
+          "position": "04",
+          "summary": "The hall, looking up.",
+          "image": {
+            "path": "media/3e/3e3b873e99d344253166f0d2b597ac4df2f7e4d4482e34c023547eeffeaee9f2.jpg",
+            "alt": "An empty stair."
+          },
+          "body": "The hall, looking up.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}
