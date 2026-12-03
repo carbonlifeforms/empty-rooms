@@ -1,11 +1,11 @@
 title = "Empty Rooms"
 author = "SiteMill"
 source = "https://github.com/carbonlifeforms/empty-rooms"
-release = "v1.0.1"
+release = "v1.1.0"
 order = 28
 tags = ["studio"]
 screenshots = ["screenshots/home.jpg"]
 
 description = """
-A photographer of rooms before anyone moves in. Series, not a grid of faces.
+Photographs of houses in the week before anyone moves in.
 """
